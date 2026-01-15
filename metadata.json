@@ -1,0 +1,5 @@
+{
+  "name": "EcoDrop: El Viaje del Agua",
+  "description": "Un juego educativo 3D interactivo que simula el proceso de una planta potabilizadora de agua (ETAP). Sigue a una gota de agua a través de las diferentes fases de limpieza.",
+  "requestFramePermissions": []
+}
